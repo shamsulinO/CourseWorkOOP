@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane xmlns:fx="http://javafx.com/fxml"
+         fx:controller="controller.MainController">
+
+    <tabs>
+
+        <Tab text="Заявители" closable="false">
+            <BorderPane>
+                <left>
+                    <VBox spacing="10" styleClass="left-panel">
+                        <Label text="Поиск заявителей" styleClass="title"/>
+                        <Label styleClass="desc" wrapText="true" text="Оставьте поля пустыми, чтобы получить всех заявителей. Для конкретного выбора заполните соответствующие данные."/>
+
+                        <TextField fx:id="searchName" promptText="Имя Фамилия"/>
+                        <TextField fx:id="searchVisa" promptText="Тип визы"/>
+
+                        <Button text="Найти" onAction="#searchApplicants"/>
+                    </VBox>
+                </left>
+                <center>
+                    <TextArea fx:id="outputArea" editable="false"/>
+                </center>
+            </BorderPane>
+        </Tab>
+
+        <Tab text="Добавить заявителя" closable="false">
+            <BorderPane>
+                <left>
+                    <VBox spacing="10" styleClass="left-panel">
+                        <Label text="Добавление заявителя" styleClass="title"/>
+                        <Label styleClass="desc" wrapText="true" text="Укажите информацию во всех доступных полях."/>
+
+                        <TextField fx:id="firstName" promptText="Имя"/>
+                        <TextField fx:id="lastName" promptText="Фамилия"/>
+                        <TextField fx:id="passport" promptText="Паспорт"/>
+                        <TextField fx:id="email" promptText="Email"/>
+                        <TextField fx:id="phone" promptText="Телефон"/>
+                        <TextField fx:id="nation" promptText="Гражданство"/>
+
+                        <Button text="Добавить" onAction="#addApplicant"/>
+                    </VBox>
+                </left>
+                <center>
+                    <TextArea fx:id="outputArea2" editable="false"/>
+                </center>
+            </BorderPane>
+        </Tab>
+
+        <Tab text="Добавить визу" closable="false">
+            <BorderPane>
+                <left>
+                    <VBox spacing="10" styleClass="left-panel">
+                        <Label text="Добавление визы" styleClass="title"/>
+                        <Label styleClass="desc" wrapText="true" text="Укажите информацию во всех доступных полях."/>
+
+                        <TextField fx:id="visaName" promptText="Имя Фамилия"/>
+                        <TextField fx:id="visaType" promptText="Тип визы"/>
+                        <TextField fx:id="duration" promptText="Длительность (дни)"/>
+                        <TextField fx:id="optional1" promptText="Опциональная информация"/>
+                        <TextField fx:id="optional2" promptText="Опциональная информация"/>
+
+                        <Button text="Создать заявку" onAction="#addVisa"/>
+                    </VBox>
+                </left>
+                <center>
+                    <TextArea fx:id="outputArea3" editable="false"/>
+                </center>
+            </BorderPane>
+        </Tab>
+
+        <Tab text="Редактировать" closable="false">
+            <BorderPane>
+                <left>
+                    <VBox spacing="10" styleClass="left-panel">
+                        <Label text="Редактирование заявителя" styleClass="title"/>
+                        <Label styleClass="desc" wrapText="true" text="Обязательно укажите имя. При необходимости измените почту, номер или паспорт. Можно все значения одновременно."/>
+
+                        <TextField fx:id="editName" promptText="Имя Фамилия"/>
+                        <TextField fx:id="newEmail" promptText="Новая почта"/>
+                        <TextField fx:id="newPhone" promptText="Новый телефон"/>
+                        <TextField fx:id="newPass" promptText="Новый номер паспорта"/>
+
+                        <Button text="Изменить" onAction="#editApplicant"/>
+                    </VBox>
+                </left>
+                <center>
+                    <TextArea fx:id="outputArea4" editable="false"/>
+                </center>
+            </BorderPane>
+        </Tab>
+
+        <Tab text="Удалить заявку" closable="false">
+            <BorderPane>
+                <left>
+                    <VBox spacing="10" styleClass="left-panel">
+                        <Label text="Удаление заявки" styleClass="title"/>
+                        <Label styleClass="desc" wrapText="true" text="Обязательно укажите имя и тип визы."/>
+
+                        <TextField fx:id="delName" promptText="Имя Фамилия"/>
+                        <TextField fx:id="delVisa" promptText="Тип визы"/>
+
+                        <Button text="Удалить" onAction="#deleteVisa"/>
+                    </VBox>
+                </left>
+                <center>
+                    <TextArea fx:id="outputArea5" editable="false"/>
+                </center>
+            </BorderPane>
+        </Tab>
+
+    </tabs>
+</TabPane>

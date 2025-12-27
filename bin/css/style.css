@@ -1,0 +1,78 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-color: #f0f2f5;
+}
+
+.tab-pane .tab-header-area .tab {
+    -fx-background-color: #4a90e2;
+    -fx-text-base-color: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20 10 20;
+    -fx-border-radius: 5 5 0 0;
+}
+
+.tab-pane .tab-header-area .tab:selected {
+    -fx-background-color: #357ABD;
+}
+
+
+.left-panel {
+    -fx-background-color: #ffffff;
+    -fx-padding: 15;
+    -fx-spacing: 10;
+    -fx-border-color: #d1d1d1;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-pref-width: 300px;
+}
+
+.text-field, .text-area {
+    -fx-background-color: #f9f9f9;
+    -fx-border-color: #b0b0b0;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+    -fx-font-size: 14px;
+}
+
+.button {
+    -fx-background-color: #4a90e2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 20 8 20;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #357ABD;
+}
+
+.text-area {
+    -fx-background-color: #fdfdfd;
+    -fx-border-color: #d1d1d1;
+    -fx-border-radius: 5;
+    -fx-padding: 10;
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #333;
+}
+
+.label {
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.title {
+    -fx-font-weight: bold;
+    -fx-font-size: 17px;
+}
+
+.desc {
+    -fx-font-weight: 500;
+    -fx-font-size: 12px;
+}
+
+.tab-pane {
+    -fx-background-color: transparent;
+}
